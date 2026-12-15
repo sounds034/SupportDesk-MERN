@@ -1,4 +1,4 @@
-# SupportDesk - Support Ticket Management System
+# SupportDesk-MERN - Support Ticket Management System
 
 SupportDesk is a full-stack MERN application for recording and tracking technical support requests. It gives a support team one place to create tickets, prioritize and update their status, find requests, and review current workload.
 
@@ -269,22 +269,12 @@ The activities below describe work completed in this project and the checks perf
 
 ## GitHub Submission
 
-The target repository name is `SupportDesk-MERN`. This workspace is currently located inside the parent `PharmaRCA` Git checkout, and no separate SupportDesk repository or remote has been created. For a standalone submission, copy or move this folder outside the parent checkout, then create an empty public GitHub repository named `SupportDesk-MERN` (do not pre-create a README, license, or `.gitignore`). From the standalone project folder, review the staged files before committing:
+The target repository is [sounds034/SupportDesk-MERN](https://github.com/sounds034/SupportDesk-MERN), configured as this project's `origin`. Before pushing, review the branch and staged changes, and confirm local environment files remain ignored:
 
 ```powershell
-git init -b main
 git status --short
 git check-ignore -v backend/.env frontend/.env
-git add .
-git status --short
-git commit -m "Prepare SupportDesk MERN submission"
-```
-
-After creating the GitHub repository, add its URL and push only when you are ready:
-
-```powershell
-git remote add origin <your-repository-url>
 git push -u origin main
 ```
 
-No repository URL is included because one has not been supplied, and no push has been performed. Before deployment, configure `MONGO_URI` and `VITE_API_URL` in the hosting provider's secret/environment settings, serve the frontend over HTTPS, restrict CORS, and review Atlas network access. Do not commit credentials.
+Before deployment, configure `MONGO_URI` and `VITE_API_URL` in the hosting provider's secret/environment settings, serve the frontend over HTTPS, restrict CORS, and review Atlas network access. Do not commit credentials.
