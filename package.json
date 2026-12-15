@@ -1,0 +1,10 @@
+{
+  "name": "supportdesk",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SupportDesk MERN support ticket management system",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev"
+  }
+}
