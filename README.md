@@ -278,3 +278,12 @@ git push -u origin main
 ```
 
 Before deployment, configure `MONGO_URI` and `VITE_API_URL` in the hosting provider's secret/environment settings, serve the frontend over HTTPS, restrict CORS, and review Atlas network access. Do not commit credentials.
+## Developer
+
+Developed by Soundarya Lahari.
+
+## Project
+
+SupportDesk – Support Ticket Management System
+
+Built using MongoDB, Express.js, React.js and Node.js.
