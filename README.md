@@ -287,3 +287,19 @@ Developed by Soundarya Lahari.
 SupportDesk – Support Ticket Management System
 
 Built using MongoDB, Express.js, React.js and Node.js.
+## 🎥 Project Demonstration
+
+Watch the complete demonstration of SupportDesk:
+
+[▶ Watch SupportDesk – MERN Stack Demo]https://drive.google.com/file/d/1hyT0xIBNZF2vSJX2mweaeg-PqEOdxuFG/view?usp=drive_link
+
+The demonstration covers:
+
+- Dashboard and ticket statistics
+- Creating support tickets
+- Viewing and managing tickets
+- Searching and filtering
+- Updating ticket status and priority
+- Deleting tickets
+
+**Project Repository:** https://github.com/sounds034/SupportDesk-MERN
